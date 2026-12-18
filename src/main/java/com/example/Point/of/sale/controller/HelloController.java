@@ -8,6 +8,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 @RequestMapping("/")
 public class HelloController {
+    // Webhook trigger test
     @GetMapping
     public String hello(){
         return "Hello from New Test :)";
