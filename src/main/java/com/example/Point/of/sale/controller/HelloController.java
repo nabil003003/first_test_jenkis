@@ -11,7 +11,7 @@ public class HelloController {
     // Webhook trigger test
     @GetMapping
     public String hello(){
-        return "Hello from New Test :)";
+        return "Hello from New Test 2:)";
     }
 
     @GetMapping("/user")
